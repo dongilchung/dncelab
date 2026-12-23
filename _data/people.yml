@@ -88,6 +88,15 @@
   google_scholar: ""
   twitter: ""
 
+- name: "Yungu Kang"
+  category: "lab_member"
+  role: "Undergraduate Intern"
+  affiliation: "College of Liberal Studies, SNU"
+  email: "ygkang25@snu.ac.kr"
+  order: 10
+  image: "/assets/images/people/yungu-kang.jpg"
+  google_scholar: ""
+  twitter: ""
 
 
 - name: "Dasom Park"
