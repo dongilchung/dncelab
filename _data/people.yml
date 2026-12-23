@@ -31,7 +31,7 @@
 - name: "Sunmin Kim"
   category: "lab_member"
   role: "Graduate Student"
-  affiliation: "Department of Biomedical Engineering"
+  affiliation: "Department of Biomedical Engineering, UNIST"
   email: "tnsals0816@unist.ac.kr"
   order: 4
   image: "/assets/images/people/sunmin-kim.jpg"
@@ -41,12 +41,44 @@
 - name: "Minjae Kim"
   category: "lab_member"
   role: "Graduate Student"
-  affiliation: "Department of Biomedical Engineering"
+  affiliation: "Department of Biomedical Engineering, UNIST"
   email: "minjae18@unist.ac.kr"
   order: 5
   image: "/assets/images/people/minjae-kim.jpg"
   google_scholar: ""
   twitter: ""
+
+- name: "Jiye Choe"
+  category: "lab_member"
+  role: "Undergraduate Intern"
+  affiliation: "Department of Biomedical Engineering, UNIST"
+  email: "jiye52155@unist.ac.kr"
+  order: 6
+  image: "/assets/images/people/jiye-choe.jpg"
+  google_scholar: ""
+  twitter: ""
+
+- name: "Jea Lee"
+  category: "lab_member"
+  role: "Undergraduate Intern"
+  affiliation: "Systems Biotechnology, Konkuk University"
+  email: "jealee2004@gmail.com"
+  order: 7
+  image: "/assets/images/people/jea-lee.jpg"
+  google_scholar: ""
+  twitter: ""
+
+- name: "Jiwon Bae"
+  category: "lab_member"
+  role: "Undergraduate Intern"
+  affiliation: "Department of Biological Sciences, UNIST"
+  email: "support7121@unist.ac.kr"
+  order: 8
+  image: "/assets/images/people/jiwon-bae.jpg"
+  google_scholar: ""
+  twitter: ""
+
+
 
 - name: "Dasom Park"
   category: "alumni"
