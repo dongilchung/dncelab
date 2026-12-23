@@ -78,6 +78,16 @@
   google_scholar: ""
   twitter: ""
 
+- name: "Sihyeon Kim"
+  category: "lab_member"
+  role: "Undergraduate Intern"
+  affiliation: "Biology major & Neuroscience minor, Grinnell College"
+  email: "kimsarah2@grinnell.edu"
+  order: 9
+  image: "/assets/images/people/sihyeon-kim.png"
+  google_scholar: ""
+  twitter: ""
+
 
 
 - name: "Dasom Park"
